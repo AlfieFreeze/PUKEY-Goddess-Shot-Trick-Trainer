@@ -1,0 +1,27 @@
+# Build outputs
+bin/
+obj/
+out/
+out-lite/
+out-standalone/
+publish/
+
+# Local offline sandbox artifacts
+NuGet.Config
+.nuget/
+.appdata/
+.dotnet/
+
+# IDE & OS files
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+Thumbs.db
+Desktop.ini
+
+# Compiled binaries (distributed via GitHub Releases, not Git history)
+*.exe
+*.dll
+*.pdb
